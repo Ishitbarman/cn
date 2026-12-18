@@ -4,23 +4,23 @@ The 12 Tcl programs from the Computer Network Laboratory NS-2 manual, one file p
 
 | # | File | Topic |
 |---|------|-------|
-| 1 | `01_point_to_point.tcl` | 3-node point-to-point network |
-| 2 | `02_ping_congestion.tcl` | Ping over a congested 6-node topology |
-| 3 | `03_ethernet_lan_cwnd.tcl` | Ethernet LAN and congestion window |
-| 4 | `04_token_ring.tcl` | Token Ring (ring topology, emulated) |
-| 5 | `05_token_ring_star.tcl` | Token Ring (star topology, emulated) |
-| 6 | `06_token_bus.tcl` | Token Bus (emulated) |
-| 7 | `07_stop_and_wait_like.tcl` | Stop-and-Wait |
-| 8 | `08_sliding_window.tcl` | Sliding Window |
-| 9 | `09_go_back_n_like.tcl` | Go-Back-N |
-| 10 | `10_simple_ess_like_wireless.tcl` | ESS-like wireless LAN |
-| 11 | `11_gsm_style.tcl` | GSM-style cellular model |
-| 12 | `12_cdma_equivalent.tcl` | CDMA-equivalent shared channel |
+| 1 | `01.tcl` | 3-node point-to-point network |
+| 2 | `02.tcl` | Ping over a congested 6-node topology |
+| 3 | `03.tcl` | Ethernet LAN and congestion window |
+| 4 | `04.tcl` | Token Ring (ring topology, emulated) |
+| 5 | `05.tcl` | Token Ring (star topology, emulated) |
+| 6 | `06.tcl` | Token Bus (emulated) |
+| 7 | `07.tcl` | Stop-and-Wait |
+| 8 | `08.tcl` | Sliding Window |
+| 9 | `09.tcl` | Go-Back-N |
+| 10 | `10.tcl` | ESS-like wireless LAN |
+| 11 | `11.tcl` | GSM-style cellular model |
+| 12 | `12.tcl` | CDMA-equivalent shared channel |
 
 Run with NS-2.35:
 
 ```sh
-ns 01_point_to_point.tcl
+ns 01.tcl
 ```
 
 ## Notes
